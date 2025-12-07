@@ -1,0 +1,10 @@
+name: 'telemed_project'
+version: '1.0'
+config-version: 2
+
+profile: 'telemed_project'
+
+models:
+  telemed_project:
+    +schema: public
+    +materialized: view
